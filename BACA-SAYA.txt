@@ -1,0 +1,25 @@
+PANDUAN PENAMAAN GAMBAR
+========================
+
+Letakkan foto/dokumentasi Anda di folder ini dengan penamaan berurutan:
+
+  pictures1.jpg   -> Foto profil / potret resmi (Hero)
+  pictures2.jpg   -> Dokumentasi kampus / wisuda (Pendidikan)
+  pictures3.jpg   -> Dokumentasi Model United Nations 2024 (Pengalaman)
+  pictures4.jpg   -> Dokumentasi Program Membangun Desa (Pengalaman)
+  pictures5.jpg   -> Dokumentasi penghargaan poster ISC 2024 (Pencapaian)
+  pictures6.jpg   -> Sertifikat HubSpot Academy (Sertifikasi)
+  pictures7.jpg   -> Sertifikat Canva Design School (Sertifikasi)
+  pictures8.jpg   -> Dokumentasi tambahan (Galeri)
+  pictures9.jpg   -> Dokumentasi tambahan (Galeri)
+  pictures10.jpg  -> Dokumentasi tambahan (Galeri)
+  pictures11.jpg  -> Dokumentasi tambahan (Galeri)
+
+Catatan:
+- Gunakan format .jpg, .jpeg, atau .png.
+- Jika memakai ekstensi lain, sesuaikan atribut "src" pada file index.html
+  (contoh: images/pictures1.jpg -> images/pictures1.png).
+- Selama gambar belum ditambahkan, situs akan menampilkan kotak placeholder
+  bertuliskan nomor urut secara otomatis (lihat js/script.js).
+- Ingin menambah slot gambar baru? Salin blok ".doc-photo-frame" di
+  index.html, lalu beri nomor urut berikutnya (pictures12, pictures13, dst).
